@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Task Manager</h1>
+
+    <input type="text" id="title" placeholder="Task Title"><br><br>
+    <textarea id="description" placeholder="Task Description"></textarea><br><br>
+    <input type="date" id="dueDate"><br><br>
+    
+    <button onclick="addTask()">Add Task</button>
+
+    <button onclick="filterTasks('all')">All</button>
+    <button onclick="filterTasks('completed')">Completed</button>
+    <button onclick="filterTasks('pending')">Pending</button>
+
+    <div id="taskList"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
